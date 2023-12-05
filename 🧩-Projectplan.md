@@ -12,29 +12,20 @@ Weinig tot geen ontwerpen, omdat we verder gaan waar we gebleven zijn.
 Mocht er toch een verandering gemaakt moeten worden, maken wij dit in Figma.
 
 # Bouwen
-Alle componenten die vorige sprint zijn gemaakt, voegen wij nu samen in 1 component library. Onderdeel van het maken van de component library is het opzetten van een nieuw project met Svelte.
-
 Wij maken gebruik van VS code om te coderen. Ook gebruiken wij Insomnia om de API responses te testen voordat we deze implementeren in de code.
-
-Ook maken wij gebruik van de volgende code conventies: 
-- Naming van JS variables/functions gaan volgens camelCase.
-- Css volgt BEM methode.
-- Tabbing spacing staat op 4 spaces
-- Gebruik maken van semi-colons.
-- Comments schrijven bij nieuwe stukjes code. Bij functies: beschrijf wat de functie doet in 1 line en schrijf regelmatig comments als er iets wordt toegevoegd aan de functie. Bij nieuwe section html: Beschrijf wat de section inhoud, kort en bondig.
-- Vaste structuur van CSS met behulp van stylelint.
 
 ## Inhoudsopgave
 * Inleiding
 * HTML
 * CSS
 * Javascript
+* VS code
  
 ## Inleiding
 Om het samenwerken makkelijker te maken, gebruiken we code conventies. Zo komt onze code goed overeen.
  
 ## Tech-stack
-Voor dit project maken we gebruik van het framework SvelteKit en het headless cms Hygraph. We kiezen hiervoor omdat onze opdrachtgever deze techstack wilt en omdat wij als studenten zijn begonnen met deze techstack.
+Voor dit project maken we gebruik van het framework SvelteKit en het headless CMS Hygraph. We kiezen hiervoor omdat onze opdrachtgever deze techstack wilt en omdat wij als studenten zijn begonnen met deze techstack.
  
 ## HTML
 In HTML schrijven we in semantische html om zo de toegankelijkheid. Zo vermijden het gebruik van `<div>` en weten screenreaders wat ze moeten voorlezen.
@@ -93,6 +84,13 @@ De volgorde in javascript die we hanteren is:
 * Het importeren en definiëren van objecten d.m.v. variabelen
 * Het event aangeven (aanklikken, hoveren)
 * Functies aangeven
+
+## VS Code
+We hanteren de volgende regels in het algemeen voor het coderen in VS Code:
+ 
+- Tabbing spacing staat op 4 spaces
+- Gebruik maken van semi-colons is optioneel, maar wel per bestand. Maak een keuze in gebruik semi-colons per bestand.
+- Comments schrijven bij nieuwe stukjes code. Bij functies: beschrijf wat de functie doet in 1 line en schrijf regelmatig comments als er iets wordt toegevoegd aan de functie. Bij nieuwe section html: Beschrijf wat de section inhoud, kort en bondig.
 
 # Integreren
 De website wordt gehost met Netlify. Verder maken wij gebruik van commits om functies toe te voegen aan de codebase en mergen wij branches als er een nieuwe functie klaar is voor productie. 
