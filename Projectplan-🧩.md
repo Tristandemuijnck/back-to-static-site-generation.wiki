@@ -2,17 +2,21 @@ Dit project is begonnen met het maken van een projectplan.
 
 Hieronder omschrijven we wat we van plan zijn binnen iedere fase van de dev life-cycle. 
 
-# Analyseren
+# Analyseren 🔍
 Tijdens de analysefase beginnen we met het inventariseren van gegeven feedback gedurende de vorige sprint review met de opdrachtgever. Aan de hand van deze inventarisatie kunnen we nieuwe taken opzetten en verdelen.
 
 Naast het verwerken van feedback kijken we ook al vooruit naar de bouwfase. Wat voor code conventies gaan we gebruiken? Wie maakt welk onderdeel?
 
-# Ontwerpen
+# Ontwerpen 🎨
 Weinig tot geen ontwerpen, omdat we verder gaan waar we gebleven zijn.
 Mocht er toch een verandering gemaakt moeten worden, maken wij dit in Figma.
 
-# Bouwen
+# Bouwen 🏗️
 Wij maken gebruik van VS code om te coderen. Ook gebruiken wij Insomnia om de API responses te testen voordat we deze implementeren in de code.
+
+# integreren ⚙️
+
+# Testen 📊
 
 ## Inhoudsopgave
 * Inleiding
