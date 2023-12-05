@@ -27,6 +27,8 @@ Het nadeel hiervan voor dit project is dat het vrij snel ingewikkeld wordt en ve
 
 ## Conclusie
 
-Na een bespreking en de bovenstaande overwegingen we erop uitgekomen dat Static site generation niet de ideale optie zou zijn voor ons project. Dit komt omdat de gebruiker een werkvorm moet kunnen uploaden, en daarna moet kunnen bekijken. De laadtijd van een statisch gegenereerde site zou daarom niet voordelig zijn voor dit project.
+We hebben niet voor CSR gekozen omdat het een langere laadtijd kan hebben, en de SEO minder goed is. ISR lijkt een goede methode, alleen wordt dit erg snel complex.
+
+Na een bespreking en de bovenstaande overwegingen we erop uitgekomen dat ook Static site generation niet de ideale optie zou zijn voor ons project. Dit komt omdat de gebruiker een werkvorm moet kunnen uploaden, en daarna moet kunnen bekijken. De laadtijd van een statisch gegenereerde site zou daarom niet voordelig zijn voor dit project. 
 
 We willen het natuurlijk wel implementeren in onze site om te kijken wat voor voordelen het wel heeft.
