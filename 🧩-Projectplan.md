@@ -7,9 +7,6 @@ Tijdens de analysefase beginnen we met het inventariseren van gegeven feedback g
 
 Naast het verwerken van feedback kijken we ook al vooruit naar de bouwfase. Wat voor code conventies gaan we gebruiken? Wie maakt welk onderdeel?
 
-## Standups
-We gaan gebruik maken van dagelijkse en wekelijkse standups. Tijdens de dagelijkse standups bespreken we wat we hebben gedaan die dag, wat we gaan doen en welke obstakels we mogelijk tegenkomen. De wekelijkse standups vinden op maandag plaats. Hier bespreken wij wat we van plan zijn om te doen gedurende de week.
-
 # Ontwerpen
 Weinig tot geen ontwerpen, omdat we verder gaan waar we gebleven zijn.
 Mocht er toch een verandering gemaakt moeten worden, maken wij dit in Figma.
@@ -144,8 +141,8 @@ Om het werk toe te kunnen voegen aan het project zal er gemerged moeten worden. 
  
 Zodra het mergen succesvol is gelukt, zorgt iedereen ervoor dat ze via Github Desktop hun branche updaten van de main. Zo heeft iedereen de recentste versie in hun branche en minimaliseert de kans dat er een conflict ontstaat bij de volgende merge.
  
-## Weekly stand-up
-Wekelijks houden we een stand-up en bespreken we de tussentijdse stand. Zo updaten we het Github project bord en wanneer een teamlid een story gereed heeft, vertelt die welke die wilt oppakken. Dit doen we elke maandag om half 1 voor het college.
+## Standups
+We gaan gebruik maken van dagelijkse en wekelijkse standups. Tijdens de dagelijkse standups bespreken we wat we hebben gedaan die dag, wat we gaan doen en welke obstakels we mogelijk tegenkomen. De wekelijkse standups vinden op maandag plaats. Hier bespreken wij wat we van plan zijn om te doen gedurende de week. Zo updaten we het Github project bord en wanneer een teamlid een story gereed heeft, vertelt die welke die wilt oppakken. Dit doen we elke maandag om half 1 voor het college.
  
 ## Documentatie
 Om het project zo begrijpbaar mogelijk maken voor externen en ontwikkelaars die met dit project aan de slag willen gaan, willen we een zo duidelijk mogelijke documentatie schrijven.
