@@ -21,11 +21,12 @@ Het nadeel hiervan voor dit project is wanneer nieuwe content wordt toegevoegd, 
 
 ## ISR Incremental Static Generation
 
-Het voordeel hiervan zou voor ons zijn;.
-Het nadeel hiervan voor dit project is
+Het voordeel hiervan zou voor ons zijn dat net als SSG deze methode snel pagina's inlaadt door ze statisch te genereren.
+
+Het nadeel hiervan voor dit project is dat het vrij snel ingewikkeld wordt en veel planning vereist.
 
 ## Conclusie
 
-Na een bespreking zijn we erop uitgekomen dat Static site generation niet de ideale optie zou zijn voor ons project. Dit komt omdat de gebruiker een werkvorm moet kunnen uploaden, en daarna moet kunnen bekijken. De laadtijd van een statisch gegenereerde site zou daarom niet voordelig zijn voor dit project.
+Na een bespreking en de bovenstaande overwegingen we erop uitgekomen dat Static site generation niet de ideale optie zou zijn voor ons project. Dit komt omdat de gebruiker een werkvorm moet kunnen uploaden, en daarna moet kunnen bekijken. De laadtijd van een statisch gegenereerde site zou daarom niet voordelig zijn voor dit project.
 
-We willen het wel implementeren in onze site om te kijken wat voor voordelen het wel heeft.
+We willen het natuurlijk wel implementeren in onze site om te kijken wat voor voordelen het wel heeft.
