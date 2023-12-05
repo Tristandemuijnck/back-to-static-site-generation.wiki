@@ -31,7 +31,7 @@ We hebben niet voor CSR gekozen omdat het een langere laadtijd kan hebben, en de
 
 Na een bespreking en de bovenstaande overwegingen we erop uitgekomen dat ook Static site generation niet de ideale optie zou zijn voor ons project. Dit komt omdat de gebruiker een werkvorm moet kunnen uploaden, en daarna moet kunnen bekijken. De laadtijd van een statisch gegenereerde site zou daarom niet voordelig zijn voor dit project. 
 
-We willen het natuurlijk wel implementeren in onze site om te kijken wat voor voordelen het wel heeft.
+We willen het natuurlijk wel implementeren in onze site om te kijken wat voor voordelen het wel heeft. Maar de ideale oplossing voor dit project blijft SSR.
 
 ## Huidige performance
 
