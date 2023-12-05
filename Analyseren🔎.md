@@ -2,11 +2,24 @@
 
 ## CSR Client Side Rendering
 
+De browser laadt een leeg HTML bestand. Met JS en CSS wordt connectie gemaakt een backend, en de pagina wordt ingeladen.
+Het voordeel hiervan zou voor ons zijn;.
+Het nadeel hiervan voor dit project is
+
 ## SSR Server Side Rendering
+
+Het voordeel hiervan zou voor ons zijn;.
+Het nadeel hiervan voor dit project is
 
 ## SSG Static Site Generation
 
+Het voordeel hiervan zou voor ons zijn;.
+Het nadeel hiervan voor dit project is
+
 ## ISR Incremental Static Generation
+
+Het voordeel hiervan zou voor ons zijn;.
+Het nadeel hiervan voor dit project is
 
 ## Conclusie
 
