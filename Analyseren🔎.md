@@ -15,8 +15,9 @@ Het nadeel hiervan voor dit project is dat de server zwaarder wordt belast doord
 
 ## SSG Static Site Generation
 
-Het voordeel hiervan zou voor ons zijn;.
-Het nadeel hiervan voor dit project is
+Het voordeel hiervan zou voor ons zijn dat de pagina makkelijk (en goedkoop) gehost kan worden. Aangezien de pagina's vooraf worden gegenereerd en als statische bestanden worden opgeslagen, is de laadtijd over het algemeen snel.
+
+Het nadeel hiervan voor dit project is wanneer nieuwe content wordt toegevoegd, moet de site opnieuw worden gegenereerd voordat de wijzigingen zichtbaar zijn. Dit is voor een gebruiker die een werkvorm wilt uploaden niet handig.
 
 ## ISR Incremental Static Generation
 
