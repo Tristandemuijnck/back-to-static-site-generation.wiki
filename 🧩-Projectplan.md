@@ -7,6 +7,9 @@ Tijdens de analysefase beginnen we met het inventariseren van gegeven feedback g
 
 Naast het verwerken van feedback kijken we ook al vooruit naar de bouwfase. Wat voor code conventies gaan we gebruiken? Wie maakt welk onderdeel?
 
+## Standups
+We gaan gebruik maken van dagelijkse en wekelijkse standups. Tijdens de dagelijkse standups bespreken we wat we hebben gedaan die dag, wat we gaan doen en welke obstakels we mogelijk tegenkomen. De wekelijkse standups vinden op maandag plaats. Hier bespreken wij wat we van plan zijn om te doen gedurende de week.
+
 # Ontwerpen
 Weinig tot geen ontwerpen, omdat we verder gaan waar we gebleven zijn.
 Mocht er toch een verandering gemaakt moeten worden, maken wij dit in Figma.
