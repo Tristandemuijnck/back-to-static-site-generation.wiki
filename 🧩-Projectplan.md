@@ -52,7 +52,9 @@ In HTML schrijven we in semantische html om zo de toegankelijkheid. Zo vermijden
 Voorbeelden van semantische html zijn: header, aside, main, footer, details, section etc.
  
 ### Prettier
-Om het inspringen van HTML zo netjes mogelijk te maken, gebruiken we de extensie Prettier. Elk teamlid heeft deze extensie
+Om het inspringen van HTML zo netjes mogelijk te maken, gebruiken we de extensie Prettier. Elk teamlid heeft deze extensie. Verder gebruiken we ook een plugin van Prettier die ervoor zorgt dat de CSS gesorteerd wordt.
+
+[Plugin for CSS Ordering](https://github.com/Siilwyn/prettier-plugin-css-order)
  
 ## CSS
 In CSS hanteren we de meeste conventies. Omdat SvelteKit de mogelijkheid biedt om in de componenten scoped css te stoppen, proberen we zoveel mogelijk de selector aan te spreken. Als het niet anders kan, schrijven we een duidelijke naam. Bijvoorbeeld:
