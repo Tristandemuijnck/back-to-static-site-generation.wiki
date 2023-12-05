@@ -9,8 +9,9 @@ Het nadeel hiervan voor dit project is: De seo(search engine optimization) van d
 
 ## SSR Server Side Rendering
 
-Het voordeel hiervan zou voor ons zijn;.
-Het nadeel hiervan voor dit project is
+Het voordeel hiervan zou voor ons zijn dat de laadtijd snel is omdat de pagina op de server al wordt geladen, voordat deze naar de client wordt gestuurd. Deze methode is SEO vriendelijk doordat de zoekmachines beter de content kan lezen. 
+
+Het nadeel hiervan voor dit project is dat de server zwaarder wordt belast doordat de server elke aanvraag moet afhandelen. Hierdoor kan de pagina tussen pagina's in traag worden.
 
 ## SSG Static Site Generation
 
