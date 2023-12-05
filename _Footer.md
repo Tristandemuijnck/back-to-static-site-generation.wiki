@@ -1,0 +1,1 @@
+© 2023 · Stefan, Demi, Tristan & Amir · Alle rechten voorbehouden
