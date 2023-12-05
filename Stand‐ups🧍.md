@@ -4,27 +4,31 @@
 
 * Wat heb je gister gedaan?
 
-Vandaag hebben we een review gehad met feedback van Irene. 
+Het project afgerond en gemergt.
 
-**Stefan:**  
+**Stefan:**  Stefan heeft zich gister ingelezen over het project.
 
-**Demi:** 
+**Demi:**  Knoppen kleur gegeven. 
 
-**Tristan:** 
+**Tristan:** Tristan heeft het nieuwe project opgezet. De iconen zijn toegevoegd aan het formulier. Bestanden proberen te uploaden in Hygraph. Projectplan opgezet.
 
 * Wat ga je de komende dagen/vandaag doen?
 
+Vandaag hebben we een review gehad met feedback van Irene. 
 
-**Stefan:** 
+**Stefan:**  Kennis gemaakt met de opdrachtgever. Code conventies toegevoegd. Samenwerkingafspraken documenteren.Stefan gaat nu de navigatie finetunen.  
 
-**Demi:** 
 
-**Tristan:** 
+**Demi:** Filter functioneel maken. Issues maken van de feedback.
+
+**Tristan:** Directus integratie staat gepland voor donderdag. Tristan gaat het Werkvorm component afmaken. 
 
 * Welke obstakels zijn er bij je huidige taken?
 
-**Stefan:** 
+Stefan werkt aan het nav component en Demi gaat verder met het filter.
 
-**Demi:** 
+**Stefan:** Action script zou een obstakel kunnen zijn. Woensdag is de navigatie af.
 
-**Tristan:** 
+**Demi:** Demi gaat de Filter afmaken. Eventueel bij Thomas kijken hoe hij het heeft gedaan. 
+
+**Tristan:** id's moeten in het engels worden gezet. Directus is een docker omgeving, maar met een licensie kan dit opgelost worden.
