@@ -4,7 +4,7 @@
 
 * Wat heb je gister gedaan?
 
-Het project afgerond en gemergt.
+Het vorige project is afgerond en gemergt.
 
 **Stefan:**  Stefan heeft zich gister ingelezen over het project.
 
@@ -31,4 +31,4 @@ Stefan werkt aan het nav component en Demi gaat verder met het filter.
 
 **Demi:** Demi gaat de Filter afmaken. Eventueel bij Thomas kijken hoe hij het heeft gedaan. 
 
-**Tristan:** id's moeten in het engels worden gezet. Directus is een docker omgeving, maar met een licensie kan dit opgelost worden.
+**Tristan:** id's moeten in het Engels worden gezet. Directus is een docker omgeving, maar met een licentie kan dit opgelost worden.
