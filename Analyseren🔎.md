@@ -4,7 +4,8 @@
 
 De browser laadt een leeg HTML bestand. Met JS en CSS wordt connectie gemaakt een backend, en de pagina wordt ingeladen.
 Het voordeel hiervan zou voor ons zijn; dat de pagina snel ingeladen is en eigenlijk niet hoeft te herladen.
-Het nadeel hiervan voor dit project is: De seo van deze render techniek is niet voordelig voor ons project, aangezien zoekmachines moeite hebben met het lezen van de ingeladen javascript content.
+
+Het nadeel hiervan voor dit project is: De seo(search engine optimization) van deze render techniek is niet voordelig voor ons project, aangezien zoekmachines moeite hebben met het lezen van de ingeladen javascript content.
 
 ## SSR Server Side Rendering
 
