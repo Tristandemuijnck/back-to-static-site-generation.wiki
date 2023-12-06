@@ -38,30 +38,27 @@ Stefan werkt aan het nav component en Demi gaat verder met het filter.
 
 * Wat heb je gister gedaan?
 
+**Stefan:**  Nog bezig met de navigatie. 
 
+**Demi:**  Verder gegaan met filter.
 
-**Stefan:** 
-
-**Demi:**  
-
-**Tristan:** 
+**Tristan:** Rebuild van de  werkvormen kaartjes gedaan.
 
 * Wat ga je de komende dagen/vandaag doen?
 
 Vandaag hebben we feedback gekregen op het design van onze leertaak
 
-**Stefan:** 
+**Stefan:** Gradients toevoegen aan de nav balk. 
 
-**Demi:** 
+**Demi:** Demi gaat verder met de zorgen dat er geen duplicates zijn.
 
-**Tristan:**
+**Tristan:** Directus proberen aan te krijgen en bestanden daar proberen te uploaden.
 
 * Welke obstakels zijn er bij je huidige taken?
 
 
+**Stefan:** Hopelijk is het te combineren met de deeltaak.
 
-**Stefan:** 
+**Demi:** De werkvormen zijn dubbel en dat is een obstakel.
 
-**Demi:** 
-
-**Tristan:** 
+**Tristan:** Deeltaak naast het opzetten van Directus kan een obstakel vormen.
