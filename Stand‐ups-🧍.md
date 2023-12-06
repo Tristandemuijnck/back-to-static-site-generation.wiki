@@ -32,3 +32,36 @@ Stefan werkt aan het nav component en Demi gaat verder met het filter.
 **Demi:** Demi gaat de Filter afmaken. Eventueel bij Thomas kijken hoe hij het heeft gedaan. 
 
 **Tristan:** id's moeten in het Engels worden gezet. Directus is een docker omgeving, maar met een licentie kan dit opgelost worden.
+
+
+## 6 december 2023
+
+* Wat heb je gister gedaan?
+
+
+
+**Stefan:** 
+
+**Demi:**  
+
+**Tristan:** 
+
+* Wat ga je de komende dagen/vandaag doen?
+
+Vandaag hebben we feedback gekregen op het design van onze leertaak
+
+**Stefan:** 
+
+**Demi:** 
+
+**Tristan:**
+
+* Welke obstakels zijn er bij je huidige taken?
+
+
+
+**Stefan:** 
+
+**Demi:** 
+
+**Tristan:** 
