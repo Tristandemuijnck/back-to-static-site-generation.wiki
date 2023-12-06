@@ -8,3 +8,5 @@ Ik heb er voor gekozen om de cards in kolommen te plaatsen naast elkaar en de ca
 <img width="866" alt="image" src="https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/43402897/50209f85-afe0-40d2-ba09-80404fe54fcd">
 
 De meest linker card optie heeft als variatie dat de "Bekijk werkvorm" link naar rechts is verplaatst en de tags direct onder de beschrijving van de werkvorm staat. Dit bleek uiteindelijk niet zo handig, omdat de tags nu meer op een button lijken dan de link naar de werkvorm. Als oplossing hiervoor kreeg ik van Cyd te tip om de tags boven de thumbnail van de werkvorm te plaatsen. Dit ziet er dan uit zoals de meest rechter card optie.
+
+Ik heb er echter voor gekozen om de tags hidden te laten totdat er over de card wordt gehovered. Dit zorgt ervoor dat er geen verwarring kan ontstaan over waar de link naar de werkvorm staat. Ook zorgt dit voor een overzichtelijkere card, omdat er minder elementen aanwezig zijn.
