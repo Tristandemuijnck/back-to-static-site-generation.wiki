@@ -62,3 +62,58 @@ Vandaag hebben we feedback gekregen op het design van onze leertaak
 **Demi:** De werkvormen zijn dubbel en dat is een obstakel.
 
 **Tristan:** Deeltaak naast het opzetten van Directus kan een obstakel vormen.
+
+## 7 december
+
+* Wat heb je gister gedaan?
+
+**Stefan:**  Stefan heeft zijn codebase opgezet. 
+
+**Demi:**  Demi heeft een ontwerp gemaakt voor de creative coding deeltaak.
+
+**Tristan:**  Tristan heeft gewerkt aan het werkvorm component. Hij heeft verschillende designs gemaakt om te testen wat het beste eruit zag en het beste was wat betreft hiërarchie.
+
+* Wat ga je de komende dagen/vandaag doen?
+
+**Stefan:**  Stefan hoopt vandaag de navigatie af te hebben omdat ik mijn deeltaak af heb voor morgen.
+Ook vul ik mijn bewijslast in voor de checkpoint morgen en tot slot zal ik wat documentatie opmaken van de navigatie.
+
+**Demi:**  De filter is voor vandaag geparkeerd, en ik ben nu bezig met het afmaken van de creative coding deeltaak. Verder moet ik ook nog checkpoints schrijven. Daarnaast zal Demi zorgen dat al de punten uit de online standup ook in de standup van de wiki worden verwerkt. 
+
+**Tristan:** Tristan gaat vandaag verder met het werkvorm component en hoop deze af te maken. Verder moet ik de deeltaak van creative coding nog maken, moet ik directus opzetten en file uploads testen en ik moet een checkpoint schrijven.
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Stefan:** Stefan kreeg een error dat hij Supabase modules miste.
+
+**Demi:** Weinig tijd en veel dingen om nog te doen
+
+**Tristan:** Tijd te kort, te veel dingen die moeten gebeuren in een te korte tijd.
+
+## 8 december
+* Wat heb je gister gedaan?
+
+**Stefan:**  
+
+**Demi:**  
+
+**Tristan:** 
+
+* Wat ga je de komende dagen/vandaag doen?
+
+
+
+**Stefan:**  
+
+**Demi:** 
+
+**Tristan:** 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+
+**Stefan:** 
+
+**Demi:** 
+
+**Tristan:** 
