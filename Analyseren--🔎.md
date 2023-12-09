@@ -38,3 +38,10 @@ We willen het natuurlijk wel implementeren in onze site om te kijken wat voor vo
 ![image](https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/112861166/7eb61477-1f3d-44b6-a134-67bb7a123fc5)
 
 ## SSG performance
+
+# Switch naar Directus
+Tijdens het maken van het uploadformulier ben ik problemen tegengekomen bij het uploaden van assets. Bij het verzenden van het formulier kreeg ik te maken met een File instance (Blob) die ik niet kun uitlezen. Deze informatie had ik nodig om de assets te kunnen koppelen aan de nieuw aangemaakte werkvorm. Toen dacht ik eraan om eerst de file te uploaden naar de assets map van Hygraph om vervolgens met de teruggekregen ID, de assets te koppelen aan de werkvorm. Hier kreeg ik het uploaden van een file naar de assets map al niet voor elkaar en dus moest ik op zoek naar een oplossing.
+
+Ik kreeg van mijn docenten de tip om gebruik te maken van Directus. Ik heb twee sprints geleden al gewerkt met Directus in combinatie met Astro. Echter was dit geen optie voor dit project, omdat ik Directus toen lokaal moest runnen met een docker container. Het hosten en dus live zetten van het project zou daardoor lastig worden. De reden voor de switch naar Directus is dat we nu beschikking hebben over de cloud versie van Directus. Dit betekent dat we geen docker container meer nodig hebben en dat we onze site dus gewoon live kunnen zetten.
+
+Als eerste test met Directus ben ik begonnen met het testen van file uploads naar de assets map. Als dit mogelijk is, kan ik verder met het uploadformulier.
