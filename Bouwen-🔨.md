@@ -41,3 +41,8 @@ Na het toevoegen van de css komt het component er zo uit te zien:
 Om ervoor te zorgen dat het component interactief wordt, maak ik een hover state waar de tags tevoorschijn komen boven de thumbnail en zorg ik ervoor dat de bekijk werkvorm link iets naar rechts beweegt. Dit is om aandacht te trekken naar de link, zodat hier op geklikt wordt.
 
 <img width="348" alt="image" src="https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/43402897/60d2b776-e59f-4a87-91b3-4d62dd357754">
+
+De code van het component en de hover state zijn hieronder te vinden:
+
+[Werkvorm card](https://github.com/Tristandemuijnck/back-to-static-site-generation/commit/e11462981d2d01de1ddf1d80b7d14b2841844dc1) <br>
+[Hover state](https://github.com/Tristandemuijnck/back-to-static-site-generation/commit/7f60a78bd08e7d19928e9266c41d32bd1a6e7d1b)
