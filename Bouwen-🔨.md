@@ -3,3 +3,33 @@ De bouwfase is begonnen met het overzetten van de codebase van de vorige sprint 
 
 # Werkvorm Card Rebuild - Tristan
 Ik maak de rebuild van de werkvorm card aan de hand van de [gemaakte ontwerpen](https://github.com/Tristandemuijnck/back-to-static-site-generation/wiki/Ontwerpen-%E2%9C%8F%EF%B8%8F#werkvorm-card---tristan).
+
+Ik ben begonnen met het maken van de html code op basis van data die wordt meegegeven met het component. In deze data staan alle werkvormen afkomstig uit (voor nu) Hygraph.
+
+```html
+<section class="werkvormen">
+    {#each data.werkvormen as werkvorm}
+        <WerkvormCard {werkvorm}/>
+    {/each}
+</section>
+```
+
+Voor elke aparte werkvorm kan ik nu data weergeven in het WerkvormCard component. Tijdens het schrijven van de html heb ik nagedacht over het gebruiken van semantische html elementen waar mogelijk. Ook heb ik geen gebruik gemaakt van classes, omdat deze niet nodig zijn binnen een component van deze omvang. Svelte scoped de css automatisch naar het component door een class te genereren voor elk component en hier de styling op toe te passen. Dit zorgt er dus voor dat ik gebruik kan maken van CSS selectors zoals article, zonder dat ik de article styling van een ander component beinvloed.
+
+```html
+<article>
+	<ul>
+	    {#each werkvorm.tags as tag}
+		<li style="border-color: {tag.kleur.hex};">{tag.titel}</li>
+	    {/each}
+	</ul>
+	<img src={werkvorm.thumbnail.url} alt="" />
+	<div>
+            <div>
+                <h2>{werkvorm.title}</h2>
+                <p>{werkvorm.korteBeschrijving}</p>
+            </div>
+            <a href={werkvorm.link}><img src="images/icons/arrow-right.svg" alt="" />Bekijk werkvorm</a>
+	</div>
+</article>
+```
