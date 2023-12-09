@@ -33,3 +33,11 @@ Voor elke aparte werkvorm kan ik nu data weergeven in het WerkvormCard component
 	</div>
 </article>
 ```
+
+Na het toevoegen van de css komt het component er zo uit te zien:
+
+<img width="1056" alt="image" src="https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/43402897/eb6115fa-babd-4a11-b718-2f8ddb82f524">
+
+Om ervoor te zorgen dat het component interactief wordt, maak ik een hover state waar de tags tevoorschijn komen boven de thumbnail en zorg ik ervoor dat de bekijk werkvorm link iets naar rechts beweegt. Dit is om aandacht te trekken naar de link, zodat hier op geklikt wordt.
+
+<img width="348" alt="image" src="https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/43402897/60d2b776-e59f-4a87-91b3-4d62dd357754">
