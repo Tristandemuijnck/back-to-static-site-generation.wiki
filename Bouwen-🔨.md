@@ -46,3 +46,6 @@ De code van het component en de hover state zijn hieronder te vinden:
 
 [Werkvorm card](https://github.com/Tristandemuijnck/back-to-static-site-generation/commit/e11462981d2d01de1ddf1d80b7d14b2841844dc1) <br>
 [Hover state](https://github.com/Tristandemuijnck/back-to-static-site-generation/commit/7f60a78bd08e7d19928e9266c41d32bd1a6e7d1b)
+
+## Directus setup - Tristan
+Aan de hand van het nieuwe datamodel richt ik de Directus omgeving in. Ik maak de verschillende collections aan en zet de content vanuit Hygraph over naar de nieuwe omgeving. 
