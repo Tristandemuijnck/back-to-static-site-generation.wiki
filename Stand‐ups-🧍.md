@@ -118,6 +118,10 @@ Projectboard bijwerken als team. Nav mergen met de main.
 
 **Tristan:** Voor nu nog geen obstakels gerelateerd aan de leertaak. Er is wel weinig tijd door de deeltaak.
 
+**Gemaakte afspraken:**
+
+We streven om de vormgeving van de filter dropdown vrijdag te mergen met de funcionaliteit van de filter. 
+
 ## 8 december
 * Wat heb je gister gedaan?
 
