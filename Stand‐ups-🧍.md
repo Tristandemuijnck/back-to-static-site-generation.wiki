@@ -90,6 +90,34 @@ Ook vul ik mijn bewijslast in voor de checkpoint morgen en tot slot zal ik wat d
 
 **Tristan:** Tijd te kort, te veel dingen die moeten gebeuren in een te korte tijd.
 
+## 11 december
+* Wat heb je gister gedaan?
+
+**Stefan:**  De nav is af en responsive. Er is een stukje creative coding toegevoegd aan de "upload een werkvorm"
+
+**Demi:**  Filter is functioneel gemaakt.
+
+**Tristan:** Documentatie geschreven over de werkvormen. documentatie over het switchen naar directus. Directus zelf is nu ook ingericht.
+
+* Wat ga je de komende dagen/vandaag doen?
+
+Projectboard bijwerken als team. Nav mergen met de main.
+
+**Stefan:**  Zoekbalk werkend maken. Vormgeving van de filter dropdown. Nav met de rest van het project mergen. Tristan helpen met het bouwen van het formulier.
+
+**Demi:** hoeveelheid gevonden tags achter de tag titel neerzetten. 
+
+**Tristan:** De werkvormen moeten nog aan Directus worden toegevoegd. Query schrijven om de data binnen te krijgen.
+
+* Welke obstakels zijn er bij je huidige taken?
+
+
+**Stefan:** Tijd door de deeltaak.
+
+**Demi:** Manier vinden om de cijfers achter de titel tags neer te zetten. Bouwen documenteren. 
+
+**Tristan:** Voor nu nog geen obstakels gerelateerd aan de leertaak. Er is wel weinig tijd door de deeltaak.
+
 ## 8 december
 * Wat heb je gister gedaan?
 
