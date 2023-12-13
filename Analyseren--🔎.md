@@ -25,7 +25,7 @@ Het voordeel hiervan zou voor ons zijn dat net als SSG deze methode snel pagina'
 
 Het nadeel hiervan voor dit project is dat het vrij snel ingewikkeld wordt en veel planning vereist.
 
-## Huidige performance
+## Huidige performance (SSR)
 
 ![image](https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/112861166/7eb61477-1f3d-44b6-a134-67bb7a123fc5)
 
