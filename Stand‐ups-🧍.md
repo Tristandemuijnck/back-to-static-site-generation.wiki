@@ -122,7 +122,7 @@ Projectboard bijwerken als team. Nav mergen met de main.
 
 We streven om de vormgeving van de filter dropdown vrijdag te mergen met de funcionaliteit van de filter. 
 
-## 8 december
+## 13 december
 * Wat heb je gister gedaan?
 
 **Stefan:**  
