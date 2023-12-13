@@ -25,6 +25,14 @@ Het voordeel hiervan zou voor ons zijn dat net als SSG deze methode snel pagina'
 
 Het nadeel hiervan voor dit project is dat het vrij snel ingewikkeld wordt en veel planning vereist.
 
+## Huidige performance
+
+![image](https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/112861166/7eb61477-1f3d-44b6-a134-67bb7a123fc5)
+
+## SSG performance
+
+![image](https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/112861166/5c79fa22-6904-4353-b99e-2a4346edc00a)
+
 ## Conclusie
 
 We hebben niet voor CSR gekozen omdat het een langere laadtijd kan hebben, en de SEO minder goed is. ISR lijkt een goede methode, alleen wordt dit erg snel complex.
@@ -32,12 +40,6 @@ We hebben niet voor CSR gekozen omdat het een langere laadtijd kan hebben, en de
 Na een bespreking en de bovenstaande overwegingen we erop uitgekomen dat ook Static site generation niet de ideale optie zou zijn voor ons project. Dit komt omdat de gebruiker een werkvorm moet kunnen uploaden, en daarna moet kunnen bekijken. De laadtijd van een statisch gegenereerde site zou daarom niet voordelig zijn voor dit project. 
 
 We willen het natuurlijk wel implementeren in onze site om te kijken wat voor voordelen het wel heeft. Maar de ideale oplossing voor dit project blijft SSR.
-
-## Huidige performance
-
-![image](https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/112861166/7eb61477-1f3d-44b6-a134-67bb7a123fc5)
-
-## SSG performance
 
 # Switch naar Directus
 Tijdens het maken van het uploadformulier ben ik problemen tegengekomen bij het uploaden van assets. Bij het verzenden van het formulier kreeg ik te maken met een File instance (Blob) die ik niet kun uitlezen. Deze informatie had ik nodig om de assets te kunnen koppelen aan de nieuw aangemaakte werkvorm. Toen dacht ik eraan om eerst de file te uploaden naar de assets map van Hygraph om vervolgens met de teruggekregen ID, de assets te koppelen aan de werkvorm. Hier kreeg ik het uploaden van een file naar de assets map al niet voor elkaar en dus moest ik op zoek naar een oplossing.
