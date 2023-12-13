@@ -125,27 +125,27 @@ We streven om de vormgeving van de filter dropdown vrijdag te mergen met de func
 ## 13 december
 * Wat heb je gister gedaan?
 
-**Stefan:**  
+**Stefan:**  deeltaak is af. focus op de leertaak. svg icoon
 
-**Demi:**  
+**Demi:**  deeltaak
 
-**Tristan:** 
+**Tristan:** deeltaak afgemaakt
 
 * Wat ga je de komende dagen/vandaag doen?
 
 
 
-**Stefan:**  
+**Stefan:**  beginnen met de styling filter
 
-**Demi:** 
+**Demi:** verder met filter. filter pushen
 
-**Tristan:** 
+**Tristan:** verder met de deeltaak
 
 * Welke obstakels zijn er bij je huidige taken?
 
 
-**Stefan:** 
+**Stefan:** icoon wordt niet goed ingeladen
 
-**Demi:** 
+**Demi:** eventuele merge conflicted.
 
-**Tristan:** 
+**Tristan:** deeltaak vormt een obstakel
