@@ -148,33 +148,38 @@ We streven om de vormgeving van de filter dropdown vrijdag te mergen met de func
 
 **Demi:** eventuele merge conflicted.
 
-**Tristan:** deeltaak vormt een obstakel
+**Tristan:** deeltaak vormt een obstakel.
 
 ## 18 december
 
 * Wat heb je gister gedaan?
 
-**Stefan:**  
 
-**Demi:** 
+**Stefan:**  zoek-balk gewerkt. riso effect achtergrond aan knoppen toegevoegd. zoekbalk werkend gemaakt.
 
-**Tristan:** 
+**Demi:** hoeveelheid gevonden werkvormen met tags toegevoegd.
+
+**Tristan:** box shadow aan werkvorm toevoegd met de juiste styling.
 
 * Wat ga je de komende dagen/vandaag doen?
 
+Het hele project met elkaar mergen. 
 
+**Stefan:** if else toevoegen voor als er geen resultaten zijn. Eventueel nog vormgeving voor de filter. Accesibily knop toevoegen. 
 
-**Stefan:** 
+**Demi:** filter mergen met werkvormen. Filter counter pushen.
 
-**Demi:** 
-
-**Tristan:** 
+**Tristan:** Styling van het formulier. 
 
 * Welke obstakels zijn er bij je huidige taken?
 
 
-**Stefan:** 
+**Stefan:** Voor nu nog geen obstakels.
 
-**Demi:** 
+**Demi:** Eventuele mergeconflicten.
 
-**Tristan:** 
+**Tristan:** Voor nu geen obstakels.
+
+voor volgende sprint:
+De hele website omzetten naar Directus.
+eventueel elipsis toevoegen aan de werkvorm kaartjes
