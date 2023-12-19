@@ -4,13 +4,15 @@ De achtergrond van de knoppen breekt met de stijl van de hva, maar zorg ervoor d
 
 Fijn dat er meer samenhang is in de pagina. Het ziet er goed uit, Irene gaat feedback vragen aan haar collega's.
 
-voor volgende sprint:
+**voor volgende sprint:**
 
 overzetten naar Directus.
 filteren en zoeken uitlijnen.
 Functionaliteit van het filteren.
 beter onderscheid tussen tags binnen de filter. 
 
-volgende afspraak:
+**volgende afspraak:**
 
 donderdag 25 januari 11.00 de oplevering.
+
+## Feedback klasgenoten
