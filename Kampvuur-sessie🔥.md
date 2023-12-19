@@ -2,14 +2,44 @@
 
 **19 december**
 
-**Stefan:**
+## Stefan:
+
+**tips en tops van jezelf**
+
 _Tips:_
+
 _Tops:_
 
-**Tristan:**
+**Tips en tops door het team**
+
 _Tips:_
+
 _Tops:_
 
-**Demi:**
+## Tristan:
+
+**tips en tops van jezelf**
+
 _Tips:_
+
+_Tops:_
+
+**Tips en tops door het team**
+
+_Tips:_
+
+_Tops:_
+
+## Demi:
+
+**tips en tops van jezelf**
+
+_Tips:_
+
+_Tops:_
+
+**Tips en tops door het team**
+
+_Tips:_
+
 _Tops:_
