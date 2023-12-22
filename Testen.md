@@ -1,4 +1,5 @@
-## Feedback Irene
+##Feedback
+## Feedback Irene 19 december 2023
 
 De achtergrond van de knoppen breekt met de stijl van de hva, maar zorg ervoor dat het niet te afleidend is of de functionaliteit van de knop in de weg zit. Consistentie in de achtergrond van de knoppen. Het legt wel de nadruk op de knop, en dat is fijn. Irene gaat testen met de hva of de knop er doorheen komt.
 
