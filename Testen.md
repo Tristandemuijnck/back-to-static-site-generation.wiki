@@ -8,19 +8,23 @@
 * Iconen toevoegen
 * het woord "Menu" verplaatsen of weghalen op desktop
 
+
 * Contact opnemen met Irene wanneer het live zetten is gelukt.
 * Filteren en zoeken werkend maken
 * Teveel witruimte bij de werkvormen
 * tonen hoeveel opties er zijn nadat er is gefilterd.
 * tekst mag iets kleiner, werkvormen mogen naast elkaar.
 
+
 * knop om tekst te vergroten(extra)
 * tags vakje toevoegen
 * tags blijven in hygraph, en kunnen door gebruikers worden geselecteerd maar de gebruiker moet zelf geen tags kunnen toevoegen binnen het formulier
 * eventueel aparte fieldsets voor het formulier
 
+
 * De website zal voornamelijk op desktop worden gebruikt
 * grote van het bestand bij het formulier (extra)
+
 
 * focus state in de kleur van de tags
 * Mocht dat niet goed zijn in contrast dan een andere focus kleur.
