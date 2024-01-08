@@ -51,3 +51,5 @@ donderdag 25 januari 11.00 de oplevering.
 Samenvatting naar Irene toegestuurd.
 
 ![image](https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/112861166/67f03139-63b6-40e8-b3fc-eb037f98b46d)
+
+![image](https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/112861166/91357b59-021c-46dc-b1d1-9d647335064e)
