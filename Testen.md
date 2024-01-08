@@ -48,4 +48,6 @@ beter onderscheid tussen tags binnen de filter.
 
 donderdag 25 januari 11.00 de oplevering.
 
-## Feedback klasgenoten
+Samenvatting naar Irene toegestuurd.
+
+![image](https://github.com/Tristandemuijnck/back-to-static-site-generation/assets/112861166/67f03139-63b6-40e8-b3fc-eb037f98b46d)
