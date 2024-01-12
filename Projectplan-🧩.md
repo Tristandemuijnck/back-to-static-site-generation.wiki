@@ -18,6 +18,8 @@ Wij maken gebruik van VS code om te coderen. Ook gebruiken wij Insomnia om de AP
 
 # Testen 📊
 
+# Code conventies
+
 ## Inhoudsopgave
 * Inleiding
 * HTML
